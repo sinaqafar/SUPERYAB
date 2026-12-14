@@ -1,3 +1,5 @@
+git clone https://github.com/sinaqafar/SUPERYAB.git
+cd SUPERYAB
 apt update 
 apt upgrade
 docker build -t restricted-content-dl .
