@@ -34,6 +34,10 @@ RUN git clone "$RCDL_REPO" /app \
 
 WORKDIR /app
 
+# Delete every downloaded file immediately after its upload (see the script).
+COPY cleanup_patch.py /tmp/cleanup_patch.py
+RUN python3 /tmp/cleanup_patch.py && rm -f /tmp/cleanup_patch.py
+
 RUN python -m pip install --upgrade pip wheel \
  && python -m pip install -r requirements.txt
 
