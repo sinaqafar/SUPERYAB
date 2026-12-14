@@ -1,0 +1,5 @@
+# The image is built from the cloned repository, so the build context
+# only needs the Dockerfile and the entrypoint script.
+*
+!Dockerfile
+!entrypoint.py
